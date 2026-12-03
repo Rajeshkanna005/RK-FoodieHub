@@ -1,0 +1,19 @@
+# Frontend
+node_modules/
+dist/
+.env
+
+# Backend
+target/
+.mvn/
+*.jar
+*.war
+
+# IDE & OS
+.vscode/
+.idea/
+.metadata/
+.settings/
+.classpath
+.project
+.DS_Store
