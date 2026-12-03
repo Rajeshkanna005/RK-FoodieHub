@@ -17,3 +17,5 @@ target/
 .classpath
 .project
 .DS_Store
+application-local.properties
+application-local.properties
